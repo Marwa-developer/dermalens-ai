@@ -1,0 +1,69 @@
+{
+  "seed": 42,
+  "group_column": "group_id",
+  "group_prefixes": "source-prefixed lesion IDs; lesion IDs remain within one split",
+  "duplicate_check": {
+    "exact_duplicate_hashes": 47,
+    "cross_source_exact_duplicate_hashes": 0,
+    "rows_removed": 49,
+    "label_conflict_rows_removed": 4,
+    "method": "exact SHA-256 byte identity only; not a perceptual near-duplicate detector"
+  },
+  "sizes": {
+    "train": 15983,
+    "validation": 3198,
+    "test": 3198
+  },
+  "sources": {
+    "train": {
+      "BCN20000": 8831,
+      "HAM10000": 7152
+    },
+    "validation": {
+      "BCN20000": 1767,
+      "HAM10000": 1431
+    },
+    "test": {
+      "BCN20000": 1766,
+      "HAM10000": 1432
+    }
+  },
+  "class_counts": {
+    "train": {
+      "nv": 7786,
+      "mel": 2828,
+      "bcc": 2368,
+      "bkl": 1588,
+      "akiec": 753,
+      "scc": 309,
+      "vasc": 181,
+      "df": 170
+    },
+    "validation": {
+      "nv": 1557,
+      "mel": 566,
+      "bcc": 473,
+      "bkl": 318,
+      "akiec": 152,
+      "scc": 61,
+      "vasc": 36,
+      "df": 35
+    },
+    "test": {
+      "nv": 1558,
+      "mel": 566,
+      "bcc": 475,
+      "bkl": 317,
+      "akiec": 151,
+      "scc": 61,
+      "vasc": 36,
+      "df": 34
+    }
+  },
+  "group_overlap": {
+    "train_validation": 0,
+    "train_test": 0,
+    "validation_test": 0
+  },
+  "limits": "Exact SHA-256 duplicates removed; perceptual near-duplicates not exhaustively screened. BCN20000 official test labels are unavailable."
+}

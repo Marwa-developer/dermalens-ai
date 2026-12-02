@@ -1,0 +1,46 @@
+{
+  "split_sizes": {
+    "train": 7152,
+    "validation": 1432,
+    "test": 1431
+  },
+  "lesion_groups": {
+    "train": 5335,
+    "validation": 1068,
+    "test": 1067
+  },
+  "cross_split_lesion_overlaps": {
+    "train-validation": 0,
+    "train-test": 0,
+    "validation-test": 0
+  },
+  "class_counts": {
+    "train": {
+      "akiec": 234,
+      "bcc": 367,
+      "bkl": 785,
+      "df": 81,
+      "mel": 795,
+      "nv": 4789,
+      "vasc": 101
+    },
+    "validation": {
+      "akiec": 47,
+      "bcc": 73,
+      "bkl": 157,
+      "df": 17,
+      "mel": 159,
+      "nv": 958,
+      "vasc": 21
+    },
+    "test": {
+      "akiec": 46,
+      "bcc": 74,
+      "bkl": 157,
+      "df": 17,
+      "mel": 159,
+      "nv": 958,
+      "vasc": 20
+    }
+  }
+}

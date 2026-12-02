@@ -1,0 +1,12 @@
+node_modules
+.venv
+.venv-*
+.git
+.env
+.env.*
+__pycache__
+*.pyc
+.pytest_cache
+*.log
+
+data/raw/

@@ -1,0 +1,18 @@
+{
+  "results/comparative/resnet50.pt": {
+    "parts": [
+      "weights/resnet50-ham10000.part-01.bin",
+      "weights/resnet50-ham10000.part-02.bin"
+    ],
+    "size_bytes": 47246789,
+    "sha256": "ad9e95f3475ef5e0ac2a31ef7458771795458f042502f88e6312c27c605774ab"
+  },
+  "results/expanded/resnet50_bcn20000.pt": {
+    "parts": [
+      "weights/resnet50-expanded-bcn20000.part-01.bin",
+      "weights/resnet50-expanded-bcn20000.part-02.bin"
+    ],
+    "size_bytes": 47253402,
+    "sha256": "560173485118a03d478919635f1c3fdf1a0ccebc77b52dc58d5d978509ef8558"
+  }
+}
