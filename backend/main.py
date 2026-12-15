@@ -192,6 +192,10 @@ def experiment_summary() -> dict[str, Any]:
         item = read_json(path, {})
         federated.append({"strategy": item.get("metadata", {}).get("strategy", path.stem), "artifact": path.name, "metadata": item.get("metadata", {}), "history": item.get("history", []), "test": item.get("test", {})})
     inspection = read_json(ROOT / "results" / "dataset" / "inspection.json", {})
+    expanded_split = read_json(ROOT / "data" / "splits" / "ham_bcn_grouped" / "split_report.json", {})
+    split_sizes = expanded_split.get("sizes", {}) if isinstance(expanded_split, dict) else {}
+    if split_sizes and all(isinstance(value, int) for value in split_sizes.values()):
+        inspection["combined_verified_rows"] = sum(split_sizes.values())
     client_counts = []
     assignments = ROOT / "data" / "splits" / "client_assignments.csv"
     if assignments.exists():
